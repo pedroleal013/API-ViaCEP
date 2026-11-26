@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+<main class="cartao-formulario">
+  <h2>Procura por Personagens(Dragon Ball)</h2>
+  <p class="instrucao">
+    Digite o Nome e clique em "Buscar" para preencher os dados do personagem.
+  </p>
+  <form id="formulario-personagem">
+    <!-- Linha de Busca do Personagem -->
+    <label for="campo-nome">Nome</label>
+    <div class="linha-busca">
+      <input
+        type="text"
+        id="campo-nome"
+        placeholder="Ex: Goku"
+        maxlength="100"
+        required
+      />
+      <button type="button" id="botao-buscar">Buscar</button>
+    </div>
+    <span id="mensagem-status" class="mensagem"></span>
+    <img
+      id="foto-personagem"
+      src=""
+      alt="Foto do personagem"
+      hidden
+    />
+    <!-- Campos Automáticos Preenchidos via API (Readonly) -->
+    <label for="campo-logradouro">Descrição / Biografia</label>
+    <input
+      type="text"
+      id="campo-logradouro"
+      placeholder="Aguardando nome..."
+      readonly
+    />
+    <label for="campo-Ki">Ki</label>
+    <input
+      type="text"
+      id="campo-Ki"
+      placeholder="Aguardando nome..."
+      readonly
+    />
+    <div class="linha-dupla">
+      <div>
+        <label for="campo-MaxKi">MaxKi</label>
+        <input type="text" id="campo-MaxKi" placeholder="MaxKi" readonly />
+      </div>
+      <div>
+        <label for="campo-race">Raça</label>
+        <input type="text" id="campo-race" placeholder="Raça" readonly />
+      </div>
+      <div>
+        <label for="campo-affiliation">Affiliation</label>
+        <input type="text" id="campo-affiliation" placeholder="Affiliation" readonly />
+      </div>
+    </div>
+    <input
+        type="hidden"
+        id="campo-id"
+        name="id"
+        value=""
+    />
+    <button type="button" id="botao-concluir" class="botao-sucesso">Concluir Busca</button>
+  </form>
+</main>
+
+</body>
+</html>
